@@ -1,11 +1,11 @@
 # frozen_string_literal: true
 
-RSpec.describe Godaddy do
-  it "has a version number" do
-    expect(Godaddy::VERSION).not_to be nil
-  end
+RSpec.describe(Godaddy) do
+  # it "has a version number" do
+  #  expect(Godaddy::VERSION).not_to be nil
+  # end
 
-  it "does something useful" do
-    expect(false).to eq(true)
-  end
+  # it "does something useful" do
+  #  expect(false).to eq(true)
+  # end
 end

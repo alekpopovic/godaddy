@@ -8,4 +8,5 @@ gemspec
 gem "irb"
 gem "rake"
 gem "rspec"
+gem "webmock"
 gem "rubocop-shopify"
